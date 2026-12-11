@@ -2,7 +2,7 @@
 .intro{
 background-image:
 linear-gradient(rgba(255,253,249,.60),rgba(255,253,249,.70)),
-url('./assets/bon-appetit-chef.jpg');
+url('./bon-appetit-chef.jpg');
 background-position:center;
 background-size:cover;
 background-repeat:no-repeat;
